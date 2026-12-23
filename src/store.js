@@ -5,7 +5,7 @@ export const DEFAULTS = {
   quality: 'auto', dynres: true, blur: .55, fov: 1, shake: 1, units: 'kmh',
   master: .8, sfx: .9, music: .5,
   rumble: 1, deadzone: .08, linear: 1.4, sens: 1, invert: false,
-  gearbox: 'auto', abs: true, tcs: 1, esc: 1, steerHelp: 1, line: 'brake', rewind: true, difficulty: 1, clock: 1, weather: 'auto', name: '',
+  gearbox: 'auto', abs: true, tcs: 1, esc: 1, steerHelp: 1, line: 'brake', rewind: true, difficulty: 1, clock: 1, weather: 'auto', name: '', tsteer: 'pad', tgas: false,
 };
 export class Store {
   constructor() {

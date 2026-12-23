@@ -1,7 +1,7 @@
 # Hayate Coast
 
-A 3D open-world racing game that runs in a browser tab, with Xbox controller support, thirteen cars
-and online play for up to eight people. It is an original game set on a fictional Japanese coast.
+A 3D open-world racing game that runs in a browser tab, with Xbox controller, keyboard and touch
+controls, thirteen cars, and online play for up to eight people. It is an original game set on a fictional Japanese coast.
 
 ## Play
 
@@ -37,6 +37,7 @@ Drives every car and runs computer-only races on every event, without a browser.
 |---|---|
 | `src/` | The game: world, physics, rendering, sound, menus |
 | `src/online.js`, `src/net.js`, `src/net-peer.js` | Online play: shared driving, the claude.ai room link, the direct link |
+| `src/touch.js` | On-screen controls for phones and tablets |
 | `src/vehicle.js` | Car list and handling figures |
 | `tools/cars/defs/` | The shape of each modelled car |
 | `tools/cars/` | The car-body modelling kit |
