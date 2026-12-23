@@ -66,5 +66,6 @@ are not in this repository; the packed results are.
 - Trees, bark, leaves, rocks and ground textures: EZ-Tree by Daniel Greenheck, MIT.
 - three.js, MIT. PeerJS, MIT.
 - Barlow Condensed by The Barlow Project Authors, SIL Open Font License 1.1.
+- Licence texts for the font and the tree assets are in `licenses/`.
 - The other nine cars were modelled from scratch for this game under made-up names. Some are tributes to
   famous shapes. The game has no connection with any car maker.
